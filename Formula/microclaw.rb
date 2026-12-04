@@ -5,11 +5,11 @@ class Microclaw < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/microclaw/microclaw/releases/download/v1.7.0/microclaw-1.7.0-aarch64-apple-darwin.tar.gz"
-      sha256 "e40a10eedd6c7e812919cb2db3798f64ccba4112eca63ea4e63a7d6194545334"
+      url "https://github.com/microclaw/microclaw/releases/download/v1.7.1/microclaw-1.7.1-aarch64-apple-darwin.tar.gz"
+      sha256 "75539067cf34ff8d7ab957742688e1f2c22e47c0c927ebf8d10cf6695b084ba6"
     else
-      url "https://github.com/microclaw/microclaw/releases/download/v1.7.0/microclaw-1.7.0-x86_64-apple-darwin.tar.gz"
-      sha256 "35369b6ed4152fc1838f7dfd048b4e1995914535afa08d853063c75a8ae4971f"
+      url "https://github.com/microclaw/microclaw/releases/download/v1.7.1/microclaw-1.7.1-x86_64-apple-darwin.tar.gz"
+      sha256 "14ea39a9f8bea5d6c1e4e24b4d5abd69e84a63d5b2bce66be0b7795af7f27f79"
     end
   end
 
